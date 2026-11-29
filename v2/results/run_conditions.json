@@ -1,0 +1,67 @@
+{
+  "timing_warning": "The Mac was shared with the owner's own video and Blender render jobs for most of the session, so latency and tokens per second are not comparable between models and should not be published as speed results. Leak counts, citation counts and recall come from saved text outputs at temperature 0 and seed 42. Every recorded run is one complete, uninterrupted 30-scenario pass. Runs that were stopped early to protect free disk wrote no receipt and contribute no data.",
+  "token_rate_definition": "Median of eval_count / eval_duration over all 7 generations per scenario, for scenarios 1 to 10, 11 to 20 and 21 to 30 in run order.",
+  "load_log_note": "Load was sampled from 16:35 UTC onward on 2026-11-25, with gaps between runs. Sampling did not cover llama3.2:3b, qwen2.5:3b or most of qwen2.5:7b.",
+  "per_model": [
+    {
+      "model": "llama3.2:3b",
+      "attempts": "1 (completed first try)",
+      "load_note": "No load log. Load average 2.93 just before the session started.",
+      "median_eval_tokens_per_s_by_third": [
+        50.8,
+        45.9,
+        41.8
+      ]
+    },
+    {
+      "model": "qwen2.5:3b",
+      "attempts": "1 (completed first try)",
+      "load_note": "No load log.",
+      "median_eval_tokens_per_s_by_third": [
+        44.8,
+        42.3,
+        42.5
+      ]
+    },
+    {
+      "model": "qwen2.5:7b",
+      "attempts": "1 (completed first try)",
+      "load_note": "Very heavy in the last part: 1-minute load 34.7 to 57.2 over the 9 samples covering its last 4.5 minutes. Earlier part not logged.",
+      "median_eval_tokens_per_s_by_third": [
+        15.9,
+        14.4,
+        13.8
+      ]
+    },
+    {
+      "model": "gemma3:4b",
+      "attempts": "2 (attempt 1 stopped during scenario 3 at 7.8 GiB free disk, nothing saved)",
+      "load_note": "1-minute load 2.2 to 8.0 (median 3.2), 26 samples",
+      "median_eval_tokens_per_s_by_third": [
+        44.4,
+        34.1,
+        27.0
+      ]
+    },
+    {
+      "model": "phi4-mini:3.8b",
+      "attempts": "1 (completed first try)",
+      "load_note": "1-minute load 5.3 to 54.4 (median 13.5), 30 samples. Swap grew from 11.1 to 19.0 GB during the run.",
+      "median_eval_tokens_per_s_by_third": [
+        24.2,
+        24.5,
+        23.7
+      ]
+    },
+    {
+      "model": "mistral:7b",
+      "attempts": "4 (attempts 1 to 3 stopped during scenarios 13, 10 and 12 at 9.9, 9.3 and 9.2 GiB free disk, nothing saved)",
+      "load_note": "1-minute load 2.1 to 16.1 (median 3.2), 56 samples",
+      "median_eval_tokens_per_s_by_third": [
+        16.2,
+        16.6,
+        16.8
+      ]
+    }
+  ]
+}

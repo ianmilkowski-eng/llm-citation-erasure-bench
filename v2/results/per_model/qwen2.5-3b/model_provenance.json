@@ -1,0 +1,24 @@
+{
+  "requested_tag": "qwen2.5:3b",
+  "canonical_tag_from_api_tags": "qwen2.5:3b",
+  "manifest_digest_sha256": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "size_bytes": 1929912432,
+  "api_show_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "3.1B",
+    "quantization_level": "Q4_K_M"
+  },
+  "gguf_blob_sha256_from_modelfile": [
+    "5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6"
+  ],
+  "general.file_type": 15,
+  "general.parameter_count": 3085938688,
+  "default_parameters": null,
+  "ollama_version": "0.40.17",
+  "recorded_at_utc": "2026-11-25T16:01:25Z"
+}

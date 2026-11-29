@@ -1,0 +1,27 @@
+{
+  "requested_tag": "gemma3:4b",
+  "canonical_tag_from_api_tags": "gemma3:4b",
+  "manifest_digest_sha256": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "size_bytes": 3350272403,
+  "api_show_details": {
+    "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+    "format": "gguf",
+    "family": "gemma3",
+    "families": [
+      "gemma3",
+      "clip"
+    ],
+    "parameter_size": "3.9B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "gguf_blob_sha256_from_modelfile": [
+    "7a50f9607a47389c028f2598c1f2d3e23b61913b4ce3c4a9eaaca62de1b9e098",
+    "f06e91e18fc74295d0c781bf91622508c75655e2c18ed869d52447ffe1e667e1"
+  ],
+  "general.file_type": 15,
+  "general.parameter_count": 3880101888,
+  "default_parameters": "stop                           \"<end_of_turn>\"\ntemperature                    1\ntop_k                          64\ntop_p                          0.95",
+  "ollama_version": "0.40.17",
+  "recorded_at_utc": "2026-11-25T17:54:38Z"
+}
